@@ -1,4 +1,4 @@
-# Meet Jack and Blip
+# Meet Jax and Blip
 
 Two robots who keep a repair yard in space running. A small page to play with, from **Orbital Yard**, a game that is still being built.
 
